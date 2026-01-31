@@ -1,0 +1,24 @@
+{
+    "Força": [
+        {
+            "nome": "exemplo",
+            "bpm": "2",
+            "tempo": 5
+        },
+        {
+            "nome": "qsdasd",
+            "bpm": "123",
+            "tempo": 5
+        }
+    ],
+    "Sincronismo": [],
+    "Independencia": [
+        {
+            "nome": "1234 aranha",
+            "bpm": "110",
+            "tempo": 10
+        }
+    ],
+    "Velocidade": [],
+    "Resistencia": []
+}
